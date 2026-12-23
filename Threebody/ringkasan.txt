@@ -1,0 +1,46 @@
+KONDISI AWAL (NIM 025)
+m1=1.0, m2=0.75, m3=0.95 M_sun
+Biner 1-2: a=10.0 AU, e=0.25
+Bintang 3: a=25.0 AU, e=0.25, i=25 derajat, mulai di apoapsis
+Planet: a=3.0 AU terhadap bintang 1
+
+SKENARIO A_baseline
+  Nasib akhir planet : Ejected (terlontar)
+  Waktu mulai lontar : 109.5
+  Max |dE/E0|        : 9.76e-15
+  Era:
+        0.0 -    31.6 thn : Stable (S1)
+       31.6 -    31.7 thn : Chaotic
+       31.7 -    52.0 thn : Stable (S2)
+       52.0 -   109.5 thn : Chaotic
+      109.5 -  1000.0 thn : Terlontar
+
+SKENARIO B_dx_1e-6AU
+  Nasib akhir planet : Ejected (terlontar)
+  Waktu mulai lontar : 231.8
+  Max |dE/E0|        : 5.04e-15
+  Era:
+        0.0 -    31.6 thn : Stable (S1)
+       31.6 -    31.7 thn : Chaotic
+       31.7 -    52.0 thn : Stable (S2)
+       52.0 -   231.8 thn : Chaotic
+      231.8 -  1000.0 thn : Terlontar
+
+SKENARIO C_dv_1e-6AUyr
+  Nasib akhir planet : Ejected (terlontar)
+  Waktu mulai lontar : 157.0
+  Max |dE/E0|        : 6.77e-15
+  Era:
+        0.0 -    31.6 thn : Stable (S1)
+       31.6 -    31.7 thn : Chaotic
+       31.7 -    52.0 thn : Stable (S2)
+       52.0 -   157.0 thn : Chaotic
+      157.0 -  1000.0 thn : Terlontar
+
+DIVERGENSI TERHADAP BASELINE (waktu pertama selisih melewati ambang)
+  B_dx_1e-6AU: > 0.001 AU pada 41.0 thn
+  B_dx_1e-6AU: > 1.0 AU pada 102.9 thn
+  B_dx_1e-6AU: > 10.0 AU pada 118.5 thn
+  C_dv_1e-6AUyr: > 0.001 AU pada 35.9 thn
+  C_dv_1e-6AUyr: > 1.0 AU pada 101.8 thn
+  C_dv_1e-6AUyr: > 10.0 AU pada 116.0 thn
